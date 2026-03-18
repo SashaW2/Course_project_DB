@@ -1,0 +1,74 @@
+#!/bin/bash
+
+echo "=== 1. Backup ==="
+sqlplus / as sysdba << EOF
+SHUTDOWN IMMEDIATE;
+STARTUP MOUNT;
+ALTER DATABASE ARCHIVELOG;
+ALTER DATABASE OPEN;
+EXIT;
+EOF
+
+mkdir -p /opt/oracle/backup
+chmod 775 /opt/oracle/backup
+
+rman target / << EOF
+BACKUP DATABASE FORMAT '/opt/oracle/backup/full_db_%d_%U.bkp';
+BACKUP CURRENT CONTROLFILE FORMAT '/opt/oracle/backup/control_%d_%U.bkp';
+EXIT;
+EOF
+
+echo "=== 2. Удаление PDB ==="
+sqlplus / as sysdba << EOF
+ALTER PLUGGABLE DATABASE VolleyHub_pdb CLOSE IMMEDIATE;
+-- Перед удалением делаем UNPLUG в XML
+ALTER PLUGGABLE DATABASE VolleyHub_pdb UNPLUG INTO '/opt/oracle/backup/volleyhub.xml';
+DROP PLUGGABLE DATABASE VolleyHub_pdb INCLUDING DATAFILES;
+EXIT;
+EOF
+
+echo "=== 3. Восстановление базы ==="
+sqlplus / as sysdba << EOF
+SHUTDOWN IMMEDIATE;
+STARTUP NOMOUNT;
+EXIT;
+EOF
+
+CTL_FILE=$(ls -t /opt/oracle/backup/control_XE_*.bkp 2>/dev/null | head -1)
+
+rman target / << EOF
+RESTORE CONTROLFILE FROM '$CTL_FILE';
+ALTER DATABASE MOUNT;
+RESTORE DATABASE;
+RECOVER DATABASE;
+ALTER DATABASE OPEN RESETLOGS;
+EXIT;
+EOF
+
+echo "=== 4. Проверка восстановленных файлов ==="
+sqlplus / as sysdba << EOF
+SELECT file#, name, status FROM v\$datafile WHERE name LIKE '%VolleyHub%';
+EXIT;
+EOF
+
+echo "=== 5. Создание PDB из XML ==="
+sqlplus / as sysdba << EOF
+-- Проверяем, не существует ли уже PDB
+SELECT pdb_id, pdb_name, status FROM dba_pdbs WHERE pdb_name = 'VOLLEYHUB_PDB';
+
+-- Если не существует, создаем PDB из XML
+CREATE PLUGGABLE DATABASE VolleyHub_pdb
+USING '/opt/oracle/backup/volleyhub.xml'
+NOCOPY
+TEMPFILE REUSE;
+
+-- Открываем PDB
+ALTER PLUGGABLE DATABASE VolleyHub_pdb OPEN;
+ALTER PLUGGABLE DATABASE VolleyHub_pdb SAVE STATE;
+
+-- Проверяем
+SELECT name, open_mode FROM v\$pdbs;
+EXIT;
+EOF
+
+echo "=== Готово! ==="

@@ -1,0 +1,153 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!--AccountWindow.xaml-->
+    <Color x:Key="MainBackground">#1A1A1A</Color>
+    <Color x:Key="SecondaryBackground">#2D2D2D</Color>
+    <Color x:Key="BorderColor">#404040</Color>
+    <Color x:Key="PrimaryButton">#2E7D32</Color>
+    <Color x:Key="PrimaryButtonHover">#1B5E20</Color>
+    <Color x:Key="SecondaryButton">#1565C0</Color>
+    <Color x:Key="SecondaryButtonHover">#0D47A1</Color>
+    <Color x:Key="TextPrimary">White</Color>
+    <Color x:Key="TextSecondary">#E0E0E0</Color>
+    <Color x:Key="ErrorText">#EF9A9A</Color>
+    <Color x:Key="SectionBackground">#2D2D2D</Color>
+    <Color x:Key="ToggleButtonBackground">#333333</Color>
+    <Color x:Key="ToggleButtonActive">#404040</Color>
+    <Color x:Key="WindowBorderColor">#404040</Color>
+
+    <!--AboutAppWindow.xaml-->
+    <Color x:Key="AboutAppWindow_MainBackground">#1A1A1A</Color>
+    <Color x:Key="AboutAppWindow_Border">#404040</Color>
+    <Color x:Key="AboutAppWindow_Shadow">#444444</Color>
+    <Color x:Key="AboutAppWindow_TextPrimary">#FFFFFF</Color>
+    <Color x:Key="AboutAppWindow_TextSecondary">#CCCCCC</Color>
+    <Color x:Key="AboutAppWindow_TextTertiary">#999999</Color>
+
+    <!-- AddAdvertisementWindow.xaml -->
+    <Color x:Key="AddAdvert_MainBackground">#1A1A1A</Color>
+    <Color x:Key="AddAdvert_SecondaryBackground">#2D2D2D</Color>
+    <Color x:Key="AddAdvert_Border">#404040</Color>
+    <Color x:Key="AddAdvert_TextPrimary">#FFFFFF</Color>
+    <Color x:Key="AddAdvert_ButtonBackground">#2E7D32</Color>
+    <Color x:Key="AddAdvert_ButtonHover">#1B5E20</Color>
+    <Color x:Key="AddAdvert_ToggleActive">#404040</Color>
+
+    <!--AdvertCard.xaml-->
+    <Color x:Key="MainButton">#B3343F</Color>
+    <Color x:Key="MainButtonHover">#992B34</Color>
+    <Color x:Key="MainButtonPressed">#7F222A</Color>
+    <Color x:Key="DangerButton">#CC2A2A</Color>
+
+    <Color x:Key="AdvertCardDarkPrimaryButtonColor">#64B5F6</Color>
+    <Color x:Key="AdvertCardDarkPrimaryButtonHoverColor">#42A5F5</Color>
+    <Color x:Key="AdvertCardDarkPrimaryButtonPressedColor">#2196F3</Color>
+    <Color x:Key="AdvertCardDarkPrimaryButtonTextColor">#000000</Color>
+
+    <Color x:Key="AdvertCardDarkSecondaryButtonColor">#78909C</Color>
+    <Color x:Key="AdvertCardDarkSecondaryButtonHoverColor">#607D8B</Color>
+    <Color x:Key="AdvertCardDarkSecondaryButtonPressedColor">#546E7A</Color>
+    <Color x:Key="AdvertCardDarkSecondaryButtonTextColor">#FFFFFF</Color>
+
+    <Color x:Key="AdvertCardDarkDangerButtonColor">#EF5350</Color>
+    <Color x:Key="AdvertCardDarkDangerButtonHoverColor">#E53935</Color>
+    <Color x:Key="AdvertCardDarkDangerButtonPressedColor">#D32F2F</Color>
+    <Color x:Key="AdvertCardDarkDangerButtonTextColor">#FFFFFF</Color>
+
+    <!--FiltersWindow.xaml-->
+    <Color x:Key="ClearButtonHover">#333330</Color>
+
+    <!--MainWindow.xaml-->
+    <!-- Границы -->
+    <SolidColorBrush x:Key="FilterBorderBrush" Color="#4A4A4A"/>
+    <SolidColorBrush x:Key="FilterButtonBorderBrush" Color="#707070"/>
+    <SolidColorBrush x:Key="FilterButtonHoverBorder" Color="#909090"/>
+
+    <!-- Фоны -->
+    <SolidColorBrush x:Key="FilterButtonBackground" Color="#2A2A2A"/>
+    <SolidColorBrush x:Key="FilterButtonHoverBackground" Color="#353535"/>
+    <SolidColorBrush x:Key="FilterButtonPressedBackground" Color="#404040"/>
+
+    <!-- Тени -->
+    <Color x:Key="ShadowColor">#FFFFFF</Color>
+
+    <!--AccountWindow.xaml-->
+    <SolidColorBrush x:Key="MainBackgroundBrush" Color="{StaticResource MainBackground}"/>
+    <SolidColorBrush x:Key="SecondaryBackgroundBrush" Color="{StaticResource SecondaryBackground}"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}"/>
+    <SolidColorBrush x:Key="PrimaryButtonBrush" Color="{StaticResource PrimaryButton}"/>
+    <SolidColorBrush x:Key="PrimaryButtonHoverBrush" Color="{StaticResource PrimaryButtonHover}"/>
+    <SolidColorBrush x:Key="SecondaryButtonBrush" Color="{StaticResource SecondaryButton}"/>
+    <SolidColorBrush x:Key="SecondaryButtonHoverBrush" Color="{StaticResource SecondaryButtonHover}"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="{StaticResource TextPrimary}"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="{StaticResource TextSecondary}"/>
+    <SolidColorBrush x:Key="ErrorTextBrush" Color="{StaticResource ErrorText}"/>
+    <SolidColorBrush x:Key="SectionBackgroundBrush" Color="{StaticResource SectionBackground}"/>
+    <SolidColorBrush x:Key="ToggleButtonBackgroundBrush" Color="{StaticResource ToggleButtonBackground}"/>
+    <SolidColorBrush x:Key="ToggleButtonActiveBrush" Color="{StaticResource ToggleButtonActive}"/>
+    <SolidColorBrush x:Key="WindowBorderBrush" Color="{StaticResource WindowBorderColor}"/>
+
+    <!--AboutAppWindow.xaml-->
+    <SolidColorBrush x:Key="AboutAppWindow_MainBackgroundBrush" Color="{StaticResource AboutAppWindow_MainBackground}"/>
+    <SolidColorBrush x:Key="AboutAppWindow_BorderBrush" Color="{StaticResource AboutAppWindow_Border}"/>
+    <SolidColorBrush x:Key="AboutAppWindow_TextPrimaryBrush" Color="{StaticResource AboutAppWindow_TextPrimary}"/>
+    <SolidColorBrush x:Key="AboutAppWindow_TextSecondaryBrush" Color="{StaticResource AboutAppWindow_TextSecondary}"/>
+    <SolidColorBrush x:Key="AboutAppWindow_TextTertiaryBrush" Color="{StaticResource AboutAppWindow_TextTertiary}"/>
+
+    <!-- AddAdvertisementWindow.xaml -->
+    <SolidColorBrush x:Key="AddAdvert_MainBackgroundBrush" Color="{StaticResource AddAdvert_MainBackground}"/>
+    <SolidColorBrush x:Key="AddAdvert_SecondaryBackgroundBrush" Color="{StaticResource AddAdvert_SecondaryBackground}"/>
+    <SolidColorBrush x:Key="AddAdvert_BorderBrush" Color="{StaticResource AddAdvert_Border}"/>
+    <SolidColorBrush x:Key="AddAdvert_TextPrimaryBrush" Color="{StaticResource AddAdvert_TextPrimary}"/>
+    <SolidColorBrush x:Key="AddAdvert_ButtonBackgroundBrush" Color="{StaticResource AddAdvert_ButtonBackground}"/>
+    <SolidColorBrush x:Key="AddAdvert_ButtonHoverBrush" Color="{StaticResource AddAdvert_ButtonHover}"/>
+    <SolidColorBrush x:Key="AddAdvert_ToggleActiveBrush" Color="{StaticResource AddAdvert_ToggleActive}"/>
+
+    <!--AdvertCard.xaml-->
+    <SolidColorBrush x:Key="MainButtonBrush" Color="{StaticResource MainButton}"/>
+    <SolidColorBrush x:Key="MainButtonHoverBrush" Color="{StaticResource MainButtonHover}"/>
+    <SolidColorBrush x:Key="MainButtonPressedBrush" Color="{StaticResource MainButtonPressed}"/>
+    <SolidColorBrush x:Key="DangerButtonBrush" Color="{StaticResource DangerButton}"/>
+
+    <SolidColorBrush x:Key="AdvertCardPrimaryButtonBrush" 
+                Color="{DynamicResource AdvertCardPrimaryButtonColor}"/>
+    <SolidColorBrush x:Key="AdvertCardPrimaryButtonHoverBrush" 
+                Color="{DynamicResource AdvertCardPrimaryButtonHoverColor}"/>
+    <SolidColorBrush x:Key="AdvertCardPrimaryButtonPressedBrush" 
+                Color="{DynamicResource AdvertCardPrimaryButtonPressedColor}"/>
+    <SolidColorBrush x:Key="AdvertCardPrimaryButtonTextBrush" 
+                Color="{DynamicResource AdvertCardPrimaryButtonTextColor}"/>
+
+    <SolidColorBrush x:Key="AdvertCardSecondaryButtonBrush" 
+                Color="{DynamicResource AdvertCardSecondaryButtonColor}"/>
+    <SolidColorBrush x:Key="AdvertCardSecondaryButtonHoverBrush" 
+                Color="{DynamicResource AdvertCardSecondaryButtonHoverColor}"/>
+    <SolidColorBrush x:Key="AdvertCardSecondaryButtonPressedBrush" 
+                Color="{DynamicResource AdvertCardSecondaryButtonPressedColor}"/>
+    <SolidColorBrush x:Key="AdvertCardSecondaryButtonTextBrush" 
+                Color="{DynamicResource AdvertCardSecondaryButtonTextColor}"/>
+
+    <SolidColorBrush x:Key="AdvertCardDangerButtonBrush" 
+                Color="{DynamicResource AdvertCardDangerButtonColor}"/>
+    <SolidColorBrush x:Key="AdvertCardDangerButtonHoverBrush" 
+                Color="{DynamicResource AdvertCardDangerButtonHoverColor}"/>
+    <SolidColorBrush x:Key="AdvertCardDangerButtonPressedBrush" 
+                Color="{DynamicResource AdvertCardDangerButtonPressedColor}"/>
+    <SolidColorBrush x:Key="AdvertCardDangerButtonTextBrush" 
+                Color="{DynamicResource AdvertCardDangerButtonTextColor}"/>
+
+    <!--FiltersWindow.xaml-->
+    <SolidColorBrush x:Key="ClearButtonHoverBrush" Color="{StaticResource ClearButtonHover}"/>
+
+    <!-- Иконки -->
+    <BitmapImage x:Key="Close" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\close-white.png"/>
+    <BitmapImage x:Key="Arrow" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\right-arrow-white.png"/>
+    <BitmapImage x:Key="Logo" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\logo.png"/>
+    <BitmapImage x:Key="Location" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-maps-and-flags-447031-white.png"/>
+    <BitmapImage x:Key="FilterIcon" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-filter-3839020-white.png"/>
+    <BitmapImage x:Key="Notification" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\notification-white.png"/>
+    <BitmapImage x:Key="Bin" UriSource="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\bin-white.png"/>
+
+</ResourceDictionary>

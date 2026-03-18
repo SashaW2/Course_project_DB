@@ -1,0 +1,288 @@
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.AssemblyReference.cache
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.exe.config
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.exe
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.pdb
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\BCrypt.Net-Next.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.SqlServer.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Identity.Core.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Newtonsoft.Json.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Buffers.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Device.Portable.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Memory.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Numerics.Vectors.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\BCrypt.Net-Next.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.SqlServer.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Identity.Core.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Newtonsoft.Json.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Buffers.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Memory.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Numerics.Vectors.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Themes\DarkTheme.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Themes\LightTheme.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AddAdvertisementWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\FiltersWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Languages\English.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Languages\Russian.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationItem.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AboutAppWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AccountWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AddAdvertisementWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminUsersWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AuthorizationWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\FiltersWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\MainWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdvertCard.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\DetailsPage.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationItem.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationsWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\RegistrationWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\App.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub_MarkupCompile.cache
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub_MarkupCompile.lref
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\App.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AboutAppWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AccountWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminUsersWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AuthorizationWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\MainWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdvertCard.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\DetailsPage.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationsWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\RegistrationWindow.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.g.resources
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.CoreCompileInputs.cache
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.Up2Date
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.exe
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.pdb
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationDialog.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationDialog.baml
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminStatisticsWindow.g.cs
+D:\Универ\ООП\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminStatisticsWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.exe.config
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.exe
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.pdb
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\BCrypt.Net-Next.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.SqlServer.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Identity.Core.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Newtonsoft.Json.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Buffers.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Device.Portable.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Memory.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Numerics.Vectors.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\BCrypt.Net-Next.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.SqlServer.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Identity.Core.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Newtonsoft.Json.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Buffers.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Memory.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Numerics.Vectors.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.AssemblyReference.cache
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Themes\DarkTheme.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Themes\LightTheme.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AddAdvertisementWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\FiltersWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Languages\English.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Languages\Russian.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationItem.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AboutAppWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AccountWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AddAdvertisementWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminStatisticsWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminUsersWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AuthorizationWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\FiltersWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\MainWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdvertCard.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\DetailsPage.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationDialog.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationItem.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationsWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\RegistrationWindow.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\App.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub_MarkupCompile.cache
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub_MarkupCompile.lref
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\App.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AboutAppWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AccountWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminStatisticsWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminUsersWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AuthorizationWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\MainWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdvertCard.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\DetailsPage.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationDialog.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationsWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\RegistrationWindow.baml
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.g.resources
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.CoreCompileInputs.cache
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.Up2Date
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.exe
+D:\Универ\2 курс\2 семестр\Объектно-ориентированное программирование\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.pdb
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.exe.config
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.exe
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Volley_Hub.pdb
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\BCrypt.Net-Next.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.SqlServer.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Identity.Core.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Newtonsoft.Json.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Buffers.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Device.Portable.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Memory.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Numerics.Vectors.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\BCrypt.Net-Next.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\EntityFramework.SqlServer.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Identity.Core.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Newtonsoft.Json.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Buffers.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Memory.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Numerics.Vectors.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.AssemblyReference.cache
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Themes\DarkTheme.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Themes\LightTheme.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AddAdvertisementWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\FiltersWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Languages\English.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Resources\Languages\Russian.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationItem.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AboutAppWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AccountWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AddAdvertisementWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminStatisticsWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminUsersWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AuthorizationWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\FiltersWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\MainWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdvertCard.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\DetailsPage.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationDialog.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationItem.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationsWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\RegistrationWindow.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\App.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub_MarkupCompile.cache
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub_MarkupCompile.lref
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\App.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AboutAppWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AccountWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminStatisticsWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdminUsersWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AuthorizationWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\MainWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\AdvertCard.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\DetailsPage.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationDialog.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\NotificationsWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Views\RegistrationWindow.baml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.g.resources
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.CoreCompileInputs.cache
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.csproj.Up2Date
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.exe
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\obj\Debug\Volley_Hub.pdb
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\Oracle.ManagedDataAccess.EntityFramework.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Formats.Asn1.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Text.Encodings.Web.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Text.Json.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.ValueTuple.dll
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Formats.Asn1.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Text.Encodings.Web.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.Text.Json.xml
+D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Volley_Hub\Volley_Hub\bin\Debug\System.ValueTuple.xml

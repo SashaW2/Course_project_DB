@@ -1,0 +1,93 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Personal_account">Личный кабинет</sys:String>
+
+    <!--MainWindow.xaml-->
+    <sys:String x:Key="Add_advert">Добавить объявление</sys:String>
+    <sys:String x:Key="Notifications">Уведомления</sys:String>
+    <sys:String x:Key="About_us">О нас</sys:String>
+    <sys:String x:Key="Entry">Войти</sys:String>
+    <sys:String x:Key="Registration">Регистрация</sys:String>
+    <sys:String x:Key="All_adverts">Все объявления</sys:String>
+    <sys:String x:Key="My_adverts">Мои объявления</sys:String>
+    <sys:String x:Key="Participating">Участвую</sys:String>
+    <sys:String x:Key="Filters">Фильтры</sys:String>
+    <sys:String x:Key="No_available_adverts">Нет доступных объявлений</sys:String>
+
+    <!--RegistrationWindow.xaml-->
+    <sys:String x:Key="Name">Имя</sys:String>
+    <sys:String x:Key="Email">Электронная почта</sys:String>
+    <sys:String x:Key="Telephone">Телефон</sys:String>
+    <sys:String x:Key="Game_level">Уровень игры</sys:String>
+    <sys:String x:Key="Password">Пароль</sys:String>
+    <sys:String x:Key="Confirm_password">Подтверждение пароля</sys:String>
+    <sys:String x:Key="Register">Зарегестрироваться</sys:String>
+
+    <!--FiltersWindow.xaml-->
+    <sys:String x:Key="Street">Улица</sys:String>
+    <sys:String x:Key="Date">Дата</sys:String>
+    <sys:String x:Key="Time">Временной диапазон</sys:String>
+    <sys:String x:Key="Cost">Стоимость</sys:String>
+    <sys:String x:Key="Site_location">Расположение площадки</sys:String>
+    <sys:String x:Key="Nearest_sites">Ближайшие площадки</sys:String>
+    <sys:String x:Key="Clear">Очистить всё</sys:String>
+    <sys:String x:Key="Apply">Применить</sys:String>
+    <sys:String x:Key="Send">Отправить</sys:String>
+    <sys:String x:Key="Cancel">Отмена</sys:String>
+
+    <!--AuthorizationWindow.xaml-->
+    <sys:String x:Key="Authorization">Авторизация</sys:String>
+
+    <!--AddAdvertisementWindow.xaml-->
+    <sys:String x:Key="Address">Адрес</sys:String>
+    <sys:String x:Key="Game_time">Время игры</sys:String>
+    <sys:String x:Key="Cost_BYN">Стоимость (BYN)</sys:String>
+    <sys:String x:Key="People_count">Количество человек</sys:String>
+    <sys:String x:Key="Description">Описание (необязательное)</sys:String>
+
+    <!--AccountWindow.xaml-->
+    <sys:String x:Key="Save_changes">Сохранить изменения</sys:String>
+    <sys:String x:Key="Change_user">Сменить пользователя</sys:String>
+    <sys:String x:Key="Delete_account">Удалить аккаунт</sys:String>
+    <sys:String x:Key="Settings">Настройки</sys:String>
+    <sys:String x:Key="Language">Язык</sys:String>
+    <sys:String x:Key="English_language">Английский</sys:String>
+    <sys:String x:Key="Russian_language">Русский</sys:String>
+    <sys:String x:Key="Theme">Тема</sys:String>
+    <sys:String x:Key="Light_theme">Светлая</sys:String>
+    <sys:String x:Key="Dark_theme">Тёмная</sys:String>
+    <sys:String x:Key="Current_password">Текущий пароль</sys:String>
+    <sys:String x:Key="New_password">Новый пароль</sys:String>
+
+    <!--AboutAppWindow.xaml-->
+    <sys:String x:Key="About_app">О приложении</sys:String>
+    <sys:String x:Key="Application_description">Приложение было разработано в рамках курсового проекта по Базам данных</sys:String>
+    <sys:String x:Key="Developer">Разработчик:</sys:String>
+    <sys:String x:Key="Developer_name">Билый А.С.</sys:String>
+    <sys:String x:Key="App_version">Версия приложения 1.0</sys:String>
+
+    <!--AdvertCard.xaml-->
+    <sys:String x:Key="Date_card" xml:space="preserve">Дата: </sys:String>
+    <sys:String x:Key="Time_card" xml:space="preserve">Время: </sys:String>
+    <sys:String x:Key="Game_level_card" xml:space="preserve">Уровень: </sys:String>
+    <sys:String x:Key="Participants_card" xml:space="preserve">Участники: </sys:String>
+    <sys:String x:Key="Subscribe">Записаться</sys:String>
+    <sys:String x:Key="Unsubscribe">Отписаться</sys:String>
+    <sys:String x:Key="Edit">Редактировать</sys:String>
+    <sys:String x:Key="Delete">Удалить</sys:String>
+    <sys:String x:Key="LeaveReview">Оставить отзыв</sys:String>
+
+    <!--DetailsPage.xaml-->
+    <sys:String x:Key="Back">Назад</sys:String>
+    <sys:String x:Key="Time_page">Время</sys:String>
+    <sys:String x:Key="Participants_page">Участники</sys:String>
+    <sys:String x:Key="Description_page">Описание</sys:String>
+    <sys:String x:Key="Map">Карта</sys:String>
+    <sys:String x:Key="Sign">Подписаться</sys:String>
+    <sys:String x:Key="Unsign">Отписаться</sys:String>
+
+    <!--NotificationsWindow.xaml-->
+    <sys:String x:Key="No_available_notifications">Нет доступных уведомлений</sys:String>
+
+</ResourceDictionary>

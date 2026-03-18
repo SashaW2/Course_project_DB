@@ -1,0 +1,675 @@
+﻿<Window x:Class="Volley_Hub.Views.FiltersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FiltersWindow" Width="400" MaxHeight="650"
+        WindowStyle="None" 
+        AllowsTransparency="True"
+        Background="Transparent"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        SizeToContent="Height">
+
+    <Window.Resources>
+        <!-- Стиль для кнопок уровней -->
+        <Style x:Key="LevelButtonStyle" TargetType="ToggleButton">
+            <Setter Property="Padding" Value="6,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border x:Name="border" 
+                        Width="{TemplateBinding Width}"
+                        Height="{TemplateBinding Height}"
+                        CornerRadius="15" 
+                        Background="{DynamicResource SecondaryBackgroundBrush}"
+                        BorderBrush="{DynamicResource BorderBrush}"
+                        BorderThickness="1">
+                            <ContentPresenter Content="{TemplateBinding Content}"
+                                     ContentTemplate="{TemplateBinding ContentTemplate}"
+                                     Margin="{TemplateBinding Padding}"
+                                     HorizontalAlignment="Center"
+                                     VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="border" Property="BorderBrush" Value="{DynamicResource TextPrimaryBrush}"/>
+                                <Setter TargetName="border" Property="BorderThickness" Value="1.5"/>
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource ToggleButtonActiveBrush}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Стиль для сворачиваемых секций -->
+        <Style x:Key="CollapsibleSectionStyle" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource MainBackgroundBrush}"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource BorderBrush}"/>
+            <Setter Property="BorderThickness" Value="0,0,0,1"/>
+        </Style>
+
+        <!-- Шаблон для стрелки с анимацией -->
+        <ControlTemplate x:Key="ExpanderArrowTemplate" TargetType="ToggleButton">
+            <Grid>
+                <Image Source="{DynamicResource Arrow}"
+                       RenderTransformOrigin="0.5,0.5"
+                       Width="16" Height="16">
+                    <Image.RenderTransform>
+                        <RotateTransform x:Name="ArrowTransform" Angle="-90"/>
+                    </Image.RenderTransform>
+                </Image>
+            </Grid>
+            <ControlTemplate.Triggers>
+                <Trigger Property="IsChecked" Value="True">
+                    <Trigger.EnterActions>
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <DoubleAnimation Storyboard.TargetName="ArrowTransform"
+                                             Storyboard.TargetProperty="Angle"
+                                             To="90" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </Trigger.EnterActions>
+                    <Trigger.ExitActions>
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <DoubleAnimation Storyboard.TargetName="ArrowTransform"
+                                             Storyboard.TargetProperty="Angle"
+                                             To="-90" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </Trigger.ExitActions>
+                </Trigger>
+            </ControlTemplate.Triggers>
+        </ControlTemplate>
+    </Window.Resources>
+
+    <Grid>
+        <!-- Округленные границы -->
+        <Border CornerRadius="25" Background="{DynamicResource MainBackgroundBrush}" 
+                BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1.5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Заголовок "Фильтры" -->
+                <Border Grid.Row="0" Margin="20,15,20,0" Padding="0,0,0,15">
+                    <Grid>
+                        <TextBlock Text="{DynamicResource Filters}"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+
+                        <Image Source="{DynamicResource Close}"
+                           Width="16" Height="16"
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Center"
+                           Margin="0,0,25,0"
+                           MouseDown="CloseWindow"/>
+                    </Grid>
+                </Border>
+
+                <!-- Верхняя граница с тенью -->
+                <Border Grid.Row="0" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1"
+    HorizontalAlignment="Stretch">
+                    <Border.Effect>
+                        <DropShadowEffect Color="{DynamicResource AboutAppWindow_Shadow}" BlurRadius="20" Direction="270" ShadowDepth="1"/>
+                    </Border.Effect>
+                </Border>
+
+                <!-- Прокручиваемая область -->
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="0,0,0,0">
+                        
+                        <!-- Блок с улицей -->
+                        <Border Style="{StaticResource CollapsibleSectionStyle}">
+                            <StackPanel>
+                                <Grid Margin="25,15,25,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="{DynamicResource Street}" 
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="{DynamicResource TextPrimaryBrush}"
+                       VerticalAlignment="Center"/>
+
+                                    <ToggleButton x:Name="StreetExpander"
+                       Template="{StaticResource ExpanderArrowTemplate}"
+                       Background="Transparent"
+                       BorderThickness="0"
+                       Width="16" Height="16"
+                       HorizontalAlignment="Right"
+                       VerticalAlignment="Center"
+                       Margin="0,0,3,0"/>
+                                </Grid>
+
+                                <StackPanel x:Name="StreetContent" Margin="0,0,0,20">
+                                    <Border Margin="25,0,25,0" 
+                                          Background="{DynamicResource SecondaryBackgroundBrush}" 
+                                          CornerRadius="8" 
+                                          Height="40">
+                                              <TextBox x:Name="streetTextBox"
+                                                     BorderThickness="0"
+                                                     Background="Transparent"
+                                                     FontSize="16"
+                                                     Foreground="{DynamicResource TextPrimaryBrush}"
+                                                     Padding="10,0"
+                                                     VerticalAlignment="Center"
+                                                     VerticalContentAlignment="Center"/>
+                                    </Border>
+                                </StackPanel>
+                            </StackPanel>
+                            <Border.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked" SourceName="StreetExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="StreetContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked" SourceName="StreetExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="StreetContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </Border.Triggers>
+                        </Border>
+                        
+                        <!-- Блок с датой -->
+                        <Border Style="{StaticResource CollapsibleSectionStyle}">
+                            <StackPanel>
+                                <Grid Margin="25,15,25,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="{DynamicResource Date}"
+                                           FontSize="18"
+                                           FontWeight="Bold"
+                                           Foreground="{DynamicResource TextPrimaryBrush}"
+                                           VerticalAlignment="Center"/>
+
+                                    <ToggleButton x:Name="DateExpander"
+                                           Template="{StaticResource ExpanderArrowTemplate}"
+                                           Background="Transparent"
+                                           BorderThickness="0"
+                                           Width="16" Height="16"
+                                           HorizontalAlignment="Right"
+                                           VerticalAlignment="Center"
+                                           Margin="0,0,3,0"/>
+                                </Grid>
+
+                                <StackPanel x:Name="DateContent" Margin="0,0,0,20">
+                                    <Border Margin="25,0,25,0" 
+                                        Background="{DynamicResource SecondaryBackgroundBrush}" 
+                                        CornerRadius="8" 
+                                        Height="40">
+                                        <DatePicker x:Name="datePicker"
+                                                BorderThickness="0" 
+                                                Background="Transparent"
+                                                FontSize="16"
+                                                Padding="10,0"
+                                                HorizontalAlignment="Stretch"
+                                                VerticalAlignment="Center"/>
+                                    </Border>
+                                </StackPanel>
+                            </StackPanel>
+                            <Border.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked" SourceName="DateExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="DateContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked" SourceName="DateExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="DateContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </Border.Triggers>
+                        </Border>
+
+                        <!-- Блок с временным диапазоном -->
+                        <Border Style="{StaticResource CollapsibleSectionStyle}">
+                            <StackPanel>
+                                <Grid Margin="25,15,25,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="{DynamicResource Time}"
+                                           FontSize="18"
+                                           FontWeight="Bold"
+                                           Foreground="{DynamicResource TextPrimaryBrush}"
+                                           VerticalAlignment="Center"/>
+
+                                    <ToggleButton x:Name="TimeExpander"
+                                           Template="{StaticResource ExpanderArrowTemplate}"
+                                           Background="Transparent"
+                                           BorderThickness="0"
+                                           Width="16" Height="16"
+                                           HorizontalAlignment="Right"
+                                           VerticalAlignment="Center"
+                                           Margin="0,0,3,0"/>
+                                </Grid>
+
+                                <StackPanel x:Name="TimeContent" Margin="0,0,0,20">
+                                    <Grid Margin="25,0,25,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="8"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <Border Background="{DynamicResource SecondaryBackgroundBrush}" CornerRadius="8" Height="40">
+                                            <TextBox x:Name="startTimeTextBox"
+                                                 BorderThickness="0"
+                                                 Background="Transparent"
+                                                 FontSize="16"
+                                                 Foreground="{DynamicResource TextPrimaryBrush}"
+                                                 Padding="10,0"
+                                                 VerticalAlignment="Center"
+                                                 VerticalContentAlignment="Center"
+                                                 Text="00:00"/>
+                                        </Border>
+
+                                        <TextBlock Text="-" 
+                                               Grid.Column="1"
+                                               Foreground="{DynamicResource TextPrimaryBrush}"
+                                               FontSize="18"
+                                               VerticalAlignment="Center"
+                                               HorizontalAlignment="Center"/>
+
+                                        <Border Grid.Column="2" Background="{DynamicResource SecondaryBackgroundBrush}" CornerRadius="8" Height="40">
+                                            <TextBox x:Name="endTimeTextBox"
+                                                 BorderThickness="0"
+                                                 Background="Transparent"
+                                                 FontSize="16"
+                                                 Foreground="{DynamicResource TextPrimaryBrush}"
+                                                 Padding="10,0"
+                                                 VerticalAlignment="Center"
+                                                 VerticalContentAlignment="Center"
+                                                 Text="23:59"/>
+                                        </Border>
+                                    </Grid>
+                                </StackPanel>
+                            </StackPanel>
+                            <Border.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked" SourceName="TimeExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="TimeContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked" SourceName="TimeExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="TimeContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </Border.Triggers>
+                        </Border>
+
+                        <!-- Блок с уровнем игры -->
+                        <Border Style="{StaticResource CollapsibleSectionStyle}">
+                            <StackPanel>
+                                <Grid Margin="25,15,25,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="{DynamicResource Game_level}"
+                                           FontSize="18"
+                                           FontWeight="Bold"
+                                           Foreground="{DynamicResource TextPrimaryBrush}"
+                                           VerticalAlignment="Center"/>
+
+                                    <ToggleButton x:Name="LevelExpander"
+                                           Template="{StaticResource ExpanderArrowTemplate}"
+                                           Background="Transparent"
+                                           BorderThickness="0"
+                                           Width="16" Height="16"
+                                           HorizontalAlignment="Right"
+                                           VerticalAlignment="Center"
+                                           Margin="0,0,3,0"/>
+                                </Grid>
+
+                                <StackPanel x:Name="LevelContent" Margin="0,0,0,20">
+                                    <StackPanel x:Name="levelButtons" Orientation="Horizontal" Margin="25,0,25,0" HorizontalAlignment="Left">
+                                        <ToggleButton Content="D1" 
+                                                  Foreground="{DynamicResource TextPrimaryBrush}"
+                                                  Width="40" 
+                                                  Height="40" 
+                                                  Margin="0,0,10,0"
+                                                  Style="{StaticResource LevelButtonStyle}"/>
+
+                                        <ToggleButton Content="D2"
+                                                  Foreground="{DynamicResource TextPrimaryBrush}"
+                                                  Width="40" 
+                                                  Height="40" 
+                                                  Margin="0,0,10,0"
+                                                  Style="{StaticResource LevelButtonStyle}"/>
+
+                                        <ToggleButton Content="D3"
+                                                  Foreground="{DynamicResource TextPrimaryBrush}"
+                                                  Width="40" 
+                                                  Height="40" 
+                                                  Margin="0,0,10,0"
+                                                  Style="{StaticResource LevelButtonStyle}"/>
+
+                                        <ToggleButton Content="D4"
+                                                  Foreground="{DynamicResource TextPrimaryBrush}"
+                                                  Width="40" 
+                                                  Height="40" 
+                                                  Margin="0,0,10,0"
+                                                  Style="{StaticResource LevelButtonStyle}"/>
+
+                                        <ToggleButton Content="D4+"
+                                                  Foreground="{DynamicResource TextPrimaryBrush}"
+                                                  Width="40" 
+                                                  Height="40"
+                                                  Style="{StaticResource LevelButtonStyle}"/>
+                                    </StackPanel>
+                                </StackPanel>
+                            </StackPanel>
+                            <Border.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked" SourceName="LevelExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LevelContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked" SourceName="LevelExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LevelContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </Border.Triggers>
+                        </Border>
+
+                        <!-- Блок со стоимостью -->
+                        <Border Style="{StaticResource CollapsibleSectionStyle}">
+                            <StackPanel>
+                                <Grid Margin="25,15,25,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="{DynamicResource Cost}"
+                                           FontSize="18"
+                                           FontWeight="Bold"
+                                           Foreground="{DynamicResource TextPrimaryBrush}"
+                                           VerticalAlignment="Center"/>
+
+                                    <ToggleButton x:Name="PriceExpander"
+                                           Template="{StaticResource ExpanderArrowTemplate}"
+                                           Background="Transparent"
+                                           BorderThickness="0"
+                                           Width="16" Height="16"
+                                           HorizontalAlignment="Right"
+                                           VerticalAlignment="Center"
+                                           Margin="0,0,3,0"/>
+                                </Grid>
+
+                                <StackPanel x:Name="PriceContent" Margin="0,0,0,20">
+                                    <Grid Margin="25,0,25,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="8"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <Border Background="{DynamicResource SecondaryBackgroundBrush}" CornerRadius="8" Height="40">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                </Grid.ColumnDefinitions>
+
+                                                <TextBox x:Name="minPriceTextBox"
+                                                     BorderThickness="0"
+                                                     Background="Transparent"
+                                                     FontSize="16"
+                                                     Foreground="{DynamicResource TextPrimaryBrush}"
+                                                     Padding="10,0"
+                                                     VerticalAlignment="Center"
+                                                     VerticalContentAlignment="Center"
+                                                     Text="0"/>
+
+                                                <TextBlock Text="BYN"
+                                                       Foreground="{DynamicResource TextPrimaryBrush}"
+                                                       Grid.Column="1"
+                                                       FontSize="16"
+                                                       VerticalAlignment="Center"
+                                                       Margin="0,0,10,0"/>
+                                            </Grid>
+                                        </Border>
+
+                                        <TextBlock Text="-" 
+                                               Grid.Column="1"
+                                               Foreground="{DynamicResource TextPrimaryBrush}"
+                                               FontSize="18"
+                                               VerticalAlignment="Center"
+                                               HorizontalAlignment="Center"/>
+
+                                        <Border Grid.Column="2" Background="{DynamicResource SecondaryBackgroundBrush}" CornerRadius="8" Height="40">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                </Grid.ColumnDefinitions>
+
+                                                <TextBox x:Name="maxPriceTextBox"
+                                                     BorderThickness="0"
+                                                     Foreground="{DynamicResource TextPrimaryBrush}"
+                                                     Background="Transparent"
+                                                     FontSize="16"
+                                                     Padding="10,0"
+                                                     VerticalAlignment="Center"
+                                                     VerticalContentAlignment="Center"
+                                                     Text="100"/>
+
+                                                <TextBlock Text="BYN"
+                                                       Foreground="{DynamicResource TextPrimaryBrush}"
+                                                       Grid.Column="1"
+                                                       FontSize="16"
+                                                       VerticalAlignment="Center"
+                                                       Margin="0,0,10,0"/>
+                                            </Grid>
+                                        </Border>
+                                    </Grid>
+                                </StackPanel>
+                            </StackPanel>
+                            <Border.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked" SourceName="PriceExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="PriceContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked" SourceName="PriceExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="PriceContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </Border.Triggers>
+                        </Border>
+
+                        <!-- Блок с расположением площадки -->
+                        <Border Style="{StaticResource CollapsibleSectionStyle}">
+                            <StackPanel>
+                                <Grid Margin="25,15,25,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="{DynamicResource Site_location}"
+                                           FontSize="18"
+                                           FontWeight="Bold"
+                                           Foreground="{DynamicResource TextPrimaryBrush}"
+                                           VerticalAlignment="Center"/>
+
+                                    <ToggleButton x:Name="LocationExpander"
+                                           Template="{StaticResource ExpanderArrowTemplate}"
+                                           Background="Transparent"
+                                           BorderThickness="0"
+                                           Width="16" Height="16"
+                                           HorizontalAlignment="Right"
+                                           VerticalAlignment="Center"
+                                           Margin="0,0,3,0"/>
+                                </Grid>
+
+                                <StackPanel x:Name="LocationContent" Margin="0,0,0,20">
+                                    <ToggleButton x:Name="nearestLocationsToggle"
+                                              Content="{DynamicResource Nearest_sites}" 
+                                              FontSize="16"
+                                              Foreground="{DynamicResource TextPrimaryBrush}"
+                                              FontWeight="Bold"
+                                              Margin="25,0,25,15"
+                                              Height="40"
+                                              Padding="15,0"
+                                              Style="{StaticResource LevelButtonStyle}"
+                                              Checked="nearestLocationsToggle_Checked"/>
+
+                                    
+                                </StackPanel>
+                            </StackPanel>
+                            <Border.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked" SourceName="LocationExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LocationContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked" SourceName="LocationExpander">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LocationContent" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </Border.Triggers>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <!-- Нижняя граница с тенью -->
+                <Border Grid.Row="2" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,1,0,0"
+        HorizontalAlignment="Stretch">
+                    <Border.Effect>
+                        <DropShadowEffect Color="{DynamicResource AboutAppWindow_Shadow}" BlurRadius="20" Direction="90" ShadowDepth="1"/>
+                    </Border.Effect>
+                </Border>
+
+                <!-- Нижняя часть с кнопками -->
+                <Border Grid.Row="2" Padding="0,15,0,0">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Button Content="{DynamicResource Clear}" 
+                                Click="ClearFilters_Click"
+                                FontSize="18"
+                                FontWeight="Bold"
+                                Foreground="{DynamicResource TextPrimaryBrush}"
+                                Background="Transparent"
+                                BorderBrush="Transparent"
+                                Margin="25,0,0,20"
+                                Padding="20,8">
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border x:Name="border" CornerRadius="8" Background="Transparent" Padding="10">
+                                        <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter TargetName="border" Property="Background" Value="{DynamicResource ClearButtonHoverBrush}"/>
+                                        </Trigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+
+                        <Button Content="{DynamicResource Apply}" 
+                                Command="{Binding ApplyFilterCommand}"
+                                Grid.Column="1"
+                                FontSize="18"
+                                FontWeight="Bold"
+                                Background="{DynamicResource AddAdvert_ButtonBackgroundBrush}"
+                                Foreground="White"
+                                BorderBrush="Transparent"
+                                Height="50"
+                                Margin="90,0,25,0"
+                                Padding="20,8" Grid.ColumnSpan="2" VerticalAlignment="Top">
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border x:Name="border" CornerRadius="8" Background="{DynamicResource AddAdvert_ButtonBackgroundBrush}" Padding="10">
+                                        <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter TargetName="border" Property="Background" Value="{DynamicResource AddAdvert_ButtonHoverBrush}"/>
+                                        </Trigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,94 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    
+    <sys:String x:Key="Personal_account">Personal account</sys:String>
+    
+    <!--MainWindow.xaml-->
+    <sys:String x:Key="Add_advert">Add advert</sys:String>
+    <sys:String x:Key="Notifications">Notifications</sys:String>
+    <sys:String x:Key="About_us">About us</sys:String>
+    <sys:String x:Key="Entry">Entry</sys:String>
+    <sys:String x:Key="Registration">Registration</sys:String>
+    <sys:String x:Key="All_adverts">All adverts</sys:String>
+    <sys:String x:Key="My_adverts">My adverts</sys:String>
+    <sys:String x:Key="Participating">Participating</sys:String>
+    <sys:String x:Key="Filters">Filters</sys:String>
+    <sys:String x:Key="No_available_adverts">There are no adverts available</sys:String>
+
+    <!--RegistrationWindow.xaml-->
+    <sys:String x:Key="Name">Name</sys:String>
+    <sys:String x:Key="Email">Email</sys:String>
+    <sys:String x:Key="Telephone">Telephone</sys:String>
+    <sys:String x:Key="Game_level">Game level</sys:String>
+    <sys:String x:Key="Password">Password</sys:String>
+    <sys:String x:Key="Confirm_password">Confirm password</sys:String>
+    <sys:String x:Key="Register">Register</sys:String>
+
+    <!--FiltersWindow.xaml-->
+    <sys:String x:Key="Street">Street</sys:String>
+    <sys:String x:Key="Date">Date</sys:String>
+    <sys:String x:Key="Time">Time range</sys:String>
+    <sys:String x:Key="Cost">Cost</sys:String>
+    <sys:String x:Key="Site_location">Site location</sys:String>
+    <sys:String x:Key="Nearest_sites">Nearest sites</sys:String>
+    <sys:String x:Key="Clear">Clear</sys:String>
+    <sys:String x:Key="Apply">Apply</sys:String>
+    <sys:String x:Key="Send">Send</sys:String>
+    <sys:String x:Key="Cancel">Cancel</sys:String>
+
+    <!--AuthorizationWindow.xaml-->
+    <sys:String x:Key="Authorization">Authorization</sys:String>
+
+    <!--AddAdvertisementWindow.xaml-->
+    <sys:String x:Key="Address">Address</sys:String>
+    <sys:String x:Key="Game_time">Game time</sys:String>
+    <sys:String x:Key="Cost_BYN">Cost (BYN)</sys:String>
+    <sys:String x:Key="People_count">Number of people</sys:String>
+    <sys:String x:Key="Description">Description (optional)</sys:String>
+
+    <!--AccountWindow.xaml-->
+    <sys:String x:Key="Save_changes">Save changes</sys:String>
+    <sys:String x:Key="Change_user">Change user</sys:String>
+    <sys:String x:Key="Delete_account">Delete account</sys:String>
+    <sys:String x:Key="Settings">Settings</sys:String>
+    <sys:String x:Key="Language">Language</sys:String>
+    <sys:String x:Key="English_language">English</sys:String>
+    <sys:String x:Key="Russian_language">Russian</sys:String>
+    <sys:String x:Key="Theme">Theme</sys:String>
+    <sys:String x:Key="Light_theme">Light</sys:String>
+    <sys:String x:Key="Dark_theme">Dark</sys:String>
+    <sys:String x:Key="Current_password">Current password</sys:String>
+    <sys:String x:Key="New_password">New password</sys:String>
+
+    <!--AboutAppWindow.xaml-->
+    <sys:String x:Key="About_app">About app</sys:String>
+    <sys:String x:Key="Application_description">The application was developed as part of a course project on Databases</sys:String>
+    <sys:String x:Key="Developer">Developer:</sys:String>
+    <sys:String x:Key="Developer_name">Bilyi A.S.</sys:String>
+    <sys:String x:Key="App_version">Application version 1.0</sys:String>
+
+    <!--AdvertCard.xaml-->
+    <sys:String x:Key="Date_card" xml:space="preserve">Date: </sys:String>
+    <sys:String x:Key="Time_card" xml:space="preserve">Time: </sys:String>
+    <sys:String x:Key="Game_level_card" xml:space="preserve">Level: </sys:String>
+    <sys:String x:Key="Participants_card" xml:space="preserve">Participants: </sys:String>
+    <sys:String x:Key="Subscribe">Subscribe</sys:String>
+    <sys:String x:Key="Unsubscribe">Unsubscribe</sys:String>
+    <sys:String x:Key="Edit">Edit</sys:String>
+    <sys:String x:Key="Delete">Delete</sys:String>
+    <sys:String x:Key="LeaveReview">Leave Review</sys:String>
+
+    <!--DetailsPage.xaml-->
+    <sys:String x:Key="Back">Back</sys:String>
+    <sys:String x:Key="Time_page">Time</sys:String>
+    <sys:String x:Key="Participants_page">Participants</sys:String>
+    <sys:String x:Key="Description_page">Description</sys:String>
+    <sys:String x:Key="Map">Map</sys:String>
+    <sys:String x:Key="Sign">Sign</sys:String>
+    <sys:String x:Key="Unsign">Unsign</sys:String>
+
+    <!--NotificationsWindow.xaml-->
+    <sys:String x:Key="No_available_notifications">There are no notifications available</sys:String>
+
+</ResourceDictionary>

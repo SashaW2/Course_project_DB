@@ -1,0 +1,333 @@
+﻿<Window x:Class="Volley_Hub.Views.RegistrationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Volley_Hub.Views"
+        mc:Ignorable="d"
+        Title="Регистрация" 
+        Width="400"
+        MaxHeight="600"
+        WindowStyle="None" 
+        AllowsTransparency="True"
+        Background="Transparent"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        SizeToContent="Height">
+
+    <Window.Resources>
+        <!-- Стиль для текстовых полей с учетом кнопки глаза -->
+        <Style x:Key="PasswordFieldStyle" TargetType="Grid">
+            <Setter Property="Background" Value="{DynamicResource SecondaryBackgroundBrush}"/>
+            <Setter Property="Height" Value="40"/>
+        </Style>
+
+        <!-- Стиль для обычных текстовых полей -->
+        <Style x:Key="InputFieldStyle" TargetType="TextBox">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Background" Value="{DynamicResource SecondaryBackgroundBrush}"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Height" Value="40"/>
+        </Style>
+
+        <!-- Стиль для кнопки регистрации -->
+        <Style x:Key="RegisterButtonStyle" TargetType="Button">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Background" Value="{DynamicResource AddAdvert_ButtonBackgroundBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border" 
+                                CornerRadius="8" 
+                                Background="{TemplateBinding Background}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource AddAdvert_ButtonHoverBrush}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Стиль для кнопки глаза -->
+        <Style x:Key="EyeButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Width" Value="30"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="Margin" Value="0,0,5,0"/>
+        </Style>
+
+        <!-- Стиль для кнопок уровней -->
+        <Style x:Key="LevelButtonStyle" TargetType="ToggleButton">
+            <Setter Property="Padding" Value="6,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border x:Name="border" 
+                        Width="{TemplateBinding Width}"
+                        Height="{TemplateBinding Height}"
+                        CornerRadius="15" 
+                        Background="{DynamicResource SecondaryBackgroundBrush}"
+                        BorderBrush="{DynamicResource BorderBrush}"
+                        BorderThickness="1">
+                            <ContentPresenter Content="{TemplateBinding Content}"
+                                      ContentTemplate="{TemplateBinding ContentTemplate}"
+                                      Margin="{TemplateBinding Padding}"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="border" Property="BorderBrush" Value="{DynamicResource TextPrimaryBrush}"/>
+                                <Setter TargetName="border" Property="BorderThickness" Value="1.5"/>
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource ToggleButtonActiveBrush}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <!-- Округленные границы -->
+        <Border CornerRadius="25" Background="{DynamicResource MainBackgroundBrush}" BorderBrush="#DDDDDD" BorderThickness="1.5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Заголовок -->
+                <Border Grid.Row="0" Margin="20,15,20,0" Padding="0,0,0,15">
+                    <Grid>
+                        <TextBlock Text="{DynamicResource Registration}"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+
+                        <Image Source="{DynamicResource Close}"
+                           Width="16" Height="16"
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Center"
+                           Margin="0,0,25,0"
+                           MouseDown="CloseWindow"/>
+                    </Grid>
+                </Border>
+
+                <!-- Верхняя граница с тенью -->
+                <Border Grid.Row="0" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1"
+                        HorizontalAlignment="Stretch">
+                    <Border.Effect>
+                        <DropShadowEffect Color="{DynamicResource AboutAppWindow_Shadow}" BlurRadius="20" Direction="270" ShadowDepth="1"/>
+                    </Border.Effect>
+                </Border>
+
+                <!-- Основное содержимое -->
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="25,25,25,0">
+                        <!-- Поле для имени -->
+                        <TextBlock Text="{DynamicResource Name}"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               Margin="0,0,0,10"/>
+
+                        <TextBox x:Name="NameTextBox" 
+                             Foreground="{DynamicResource TextPrimaryBrush}"
+                             Style="{StaticResource InputFieldStyle}"
+                             Margin="0,0,0,20"/>
+
+                        <!-- Поле для почты -->
+                        <TextBlock Text="{DynamicResource Email}"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               Margin="0,0,0,10"/>
+
+                        <TextBox x:Name="EmailTextBox" 
+                             Style="{StaticResource InputFieldStyle}"
+                             Foreground="{DynamicResource TextPrimaryBrush}"
+                             Margin="0,0,0,20"/>
+
+                        <!-- Поле для телефона -->
+                        <TextBlock Text="{DynamicResource Telephone}"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource  TextPrimaryBrush}"
+                               Margin="0,0,0,10"/>
+
+                        <TextBox x:Name="PhoneTextBox" 
+                             Foreground="{DynamicResource TextPrimaryBrush}"
+                             Style="{StaticResource InputFieldStyle}"
+                             Margin="0,0,0,20"/>
+
+                        <!-- Уровень игры -->
+                        <TextBlock Text="{DynamicResource Game_level}"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               Margin="0,0,0,10"/>
+
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                            <ToggleButton x:Name="D1Button" Content="D1"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"
+                                      Width="50" Height="40"
+                                      Margin="0,0,10,0"
+                                      Style="{StaticResource LevelButtonStyle}"
+                                      Checked="LevelButton_Checked"/>
+
+                            <ToggleButton x:Name="D2Button" Content="D2"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"
+                                      Width="50" Height="40"
+                                      Margin="0,0,10,0"
+                                      Style="{StaticResource LevelButtonStyle}"
+                                      Checked="LevelButton_Checked"/>
+
+                            <ToggleButton x:Name="D3Button" Content="D3"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"
+                                      Width="50" Height="40"
+                                      Margin="0,0,10,0"
+                                      Style="{StaticResource LevelButtonStyle}"
+                                      Checked="LevelButton_Checked"/>
+
+                            <ToggleButton x:Name="D4Button" Content="D4"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"
+                                      Width="50" Height="40"
+                                      Margin="0,0,10,0"
+                                      Style="{StaticResource LevelButtonStyle}"
+                                      Checked="LevelButton_Checked"/>
+
+                            <ToggleButton x:Name="D4PlusButton" Content="D4+"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"
+                                      Width="50" Height="40"
+                                      Style="{StaticResource LevelButtonStyle}"
+                                      Checked="LevelButton_Checked"/>
+                        </StackPanel>
+
+                        <!-- Поле для пароля -->
+                        <TextBlock Text="{DynamicResource Password}"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               Margin="0,0,0,10"/>
+
+                        <Grid Style="{StaticResource PasswordFieldStyle}" Margin="0,0,0,20">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <PasswordBox x:Name="PasswordBox"
+                                      FontSize="16"
+                                      Padding="10,0,35,0"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"   
+                                      VerticalContentAlignment="Center"
+                                      Background="Transparent"
+                                      BorderThickness="0"
+                                      Height="40"
+                                      Visibility="Visible"/>
+
+                            <TextBox x:Name="PasswordTextBox"
+                                 Grid.Column="0"
+                                 FontSize="16"
+                                 Padding="10,0,35,0"
+                                 Foreground="{DynamicResource TextPrimaryBrush}"
+                                 VerticalContentAlignment="Center"
+                                 Background="Transparent"
+                                 BorderThickness="0"
+                                 Height="40"
+                                 Visibility="Collapsed"/>
+
+                            <Button x:Name="TogglePasswordButton"
+                                Grid.Column="1"
+                                Style="{StaticResource EyeButtonStyle}"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center"
+                                Click="TogglePasswordVisibility">
+                                <Image x:Name="EyeImage" 
+                                   Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\hide.png"
+                                   Width="30" Height="30"/>
+                            </Button>
+                        </Grid>
+
+                        <!-- Поле для подтверждения пароля -->
+                        <TextBlock Text="{DynamicResource Confirm_password}"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource TextPrimaryBrush}"
+                               Margin="0,0,0,10"/>
+
+                        <Grid Style="{StaticResource PasswordFieldStyle}" Margin="0,0,0,30">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <PasswordBox x:Name="ConfirmPasswordBox"
+                                      FontSize="16"
+                                      Padding="10,0,35,0"
+                                      Foreground="{DynamicResource TextPrimaryBrush}"
+                                      VerticalContentAlignment="Center"
+                                      Background="Transparent"
+                                      BorderThickness="0"
+                                      Height="40"
+                                      Visibility="Visible"/>
+
+                            <TextBox x:Name="ConfirmPasswordTextBox"
+                                 Grid.Column="0"
+                                 FontSize="16"
+                                 Foreground="{DynamicResource TextPrimaryBrush}"
+                                 Padding="10,0,35,0"
+                                 VerticalContentAlignment="Center"
+                                 Background="Transparent"
+                                 BorderThickness="0"
+                                 Height="40"
+                                 Visibility="Collapsed"/>
+
+                            <Button x:Name="ToggleConfirmPasswordButton"
+                                Grid.Column="1"
+                                Style="{StaticResource EyeButtonStyle}"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center"
+                                Click="ToggleConfirmPasswordVisibility">
+                                <Image x:Name="ConfirmEyeImage" 
+                                   Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\hide.png"
+                                   Width="30" Height="30"/>
+                            </Button>
+                        </Grid>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <!-- Нижняя граница с тенью -->
+                <Border Grid.Row="2" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,1,0,0"
+                        HorizontalAlignment="Stretch">
+                    <Border.Effect>
+                        <DropShadowEffect Color="{DynamicResource AboutAppWindow_Shadow}" BlurRadius="20" Direction="90" ShadowDepth="2"/>
+                    </Border.Effect>
+                </Border>
+
+                <!-- Кнопка регистрации -->
+                <Button Grid.Row="2" 
+                    Content="{DynamicResource Register}"
+                    Style="{StaticResource RegisterButtonStyle}"
+                    Margin="25,15,25,20"
+                    Command="{Binding RegisterCommand}"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

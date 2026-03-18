@@ -1,0 +1,406 @@
+﻿<Window x:Class="Volley_Hub.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:models="clr-namespace:Volley_Hub.Views"
+        mc:Ignorable="d"
+        Title="Volley_Hub" 
+        Height="1080" 
+        Width="1440"
+        MinWidth="800" 
+        MinHeight="600">
+    <Window.Resources>
+
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+
+        <Style x:Key="FilterBlockBorderStyle" TargetType="Border">
+            <Setter Property="CornerRadius" Value="15"/>
+            <Setter Property="BorderThickness" Value="1.5"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource FilterBorderBrush}"/>
+            <Setter Property="Background" Value="{DynamicResource MainBackgroundBrush}"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect BlurRadius="15" 
+                            Opacity="0.15" 
+                            ShadowDepth="3"
+                            Color="{DynamicResource ShadowColor}"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        
+        <Style x:Key="MenuTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="10,5"/>
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+        </Style>
+
+        <Style x:Key="MenuButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Margin" Value="5,0"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <TextBlock x:Name="menuText" 
+                           Text="{TemplateBinding Content}" 
+                           Style="{StaticResource MenuTextStyle}"/>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="menuText" Property="Foreground" Value="#E0E0E0"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="menuText" Property="Foreground" Value="#A0A0A0"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="TransparentButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <ContentPresenter/>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Стиль для кнопок-вкладок -->
+        <Style x:Key="FilterTabButtonStyle" TargetType="ToggleButton">
+            <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}"/>
+            <Setter Property="Margin" Value="15 0"/>
+            <Setter Property="Padding" Value="20 10"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border x:Name="border" 
+                        Background="Transparent"
+                        BorderBrush="Transparent"
+                        BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter x:Name="content"
+                                  ContentSource="Content"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="content" Property="TextElement.Foreground" Value="{DynamicResource MainButtonBrush}"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="False">
+                                <Setter TargetName="content" Property="TextElement.Foreground" Value="{DynamicResource TextPrimaryBrush}"/>
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="border" Property="BorderBrush" Value="{DynamicResource TextPrimaryBrush}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Стиль для кнопки фильтров -->
+        <Style x:Key="FilterButtonStyle" TargetType="Button">
+            <Setter Property="MinWidth" Value="150"/>
+            <Setter Property="MinHeight" Value="50"/>
+            <Setter Property="Margin" Value="15 0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border" 
+                        CornerRadius="15" 
+                        BorderBrush="{DynamicResource FilterButtonBorderBrush}" 
+                        BorderThickness="1" 
+                        Background="{DynamicResource FilterButtonBackground}"
+                        Padding="15,10">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Иконка с фиксированным отступом -->
+                                <Image Source="{DynamicResource FilterIcon}"
+                               Grid.Column="0"
+                               Width="25" 
+                               Height="25"
+                               HorizontalAlignment="Left"
+                               VerticalAlignment="Center"
+                               Margin="0,0,15,0"/>
+
+                                <!-- Текст с центрированием в доступном пространстве -->
+                                <TextBlock Text="{DynamicResource Filters}"
+                                   Grid.Column="1"
+                                   FontSize="20"
+                                   FontWeight="Bold"
+                                   Foreground="{DynamicResource TextPrimaryBrush}"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   TextTrimming="CharacterEllipsis"
+                                   Padding="0,0,15,0"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" 
+                                Property="Background" 
+                                Value="{DynamicResource FilterButtonHoverBackground}"/>
+                                <Setter TargetName="border" 
+                                Property="BorderBrush" 
+                                Value="{DynamicResource FilterButtonHoverBorder}"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="border" 
+                                Property="Background" 
+                                Value="{DynamicResource FilterButtonPressedBackground}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="100"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Grid Grid.Row="0" Background="{DynamicResource MainButtonBrush}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Image Grid.Column="0" 
+                   Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\logo.png"
+                   Width="200" 
+                   Height="100"
+                   VerticalAlignment="Center"
+                   Stretch="Uniform"/>
+
+            <Viewbox Grid.Column="1" 
+                     Stretch="Uniform" 
+                     StretchDirection="DownOnly"
+                     VerticalAlignment="Center"
+                     MaxWidth="800">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="{DynamicResource Add_advert}" Style="{StaticResource MenuButtonStyle}" Click="AddAdvertisementButton_Click"/>
+                    <Button Content="{DynamicResource Notifications}" Style="{StaticResource MenuButtonStyle}" Click="NotificationButton_Click"/>
+                    <Button Content="{DynamicResource About_us}" Style="{StaticResource MenuButtonStyle}" Click="AboutAppButton_Click"/>
+                    <Button Content="{DynamicResource Entry}" Style="{StaticResource MenuButtonStyle}" Click="AuthorizationButton_Click"/>
+                    <Button Content="{DynamicResource Registration}" Style="{StaticResource MenuButtonStyle}" Click="RegistrationButton_Click"/>
+                    <!-- Кнопка администратора -->
+                    <Button Content="Список пользователей" 
+                        Style="{StaticResource MenuButtonStyle}" 
+                        Click="AdminUsersButton_Click"
+                        Visibility="{Binding IsAdmin, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+                    <!-- Кнопка администратора -->
+                    <Button Content="Статистика" 
+                        Style="{StaticResource MenuButtonStyle}" 
+                        Click="AdminStatiStatisticsButton_Click"
+                        Visibility="{Binding IsAdmin, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+                </StackPanel>
+            </Viewbox>
+
+            <Button Grid.Column="2" 
+                    Click="ProfileButton_Click"
+                    Style="{StaticResource TransparentButtonStyle}"
+                    VerticalAlignment="Center"
+                    Margin="0,0,40,0">
+                <Image Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-profile-7710521.png"
+                       Width="62" 
+                       Height="62"
+                       Stretch="Uniform"/>
+            </Button>
+        </Grid>
+
+        <!-- Main Content -->
+        <Grid x:Name="MainContent" Grid.Row="1" Background="{DynamicResource MainBackgroundBrush}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Фильтры -->
+            <Grid Grid.Row="0" 
+                  Margin="40,20,40,15"
+                  VerticalAlignment="Top"
+                  Background="{DynamicResource MainBackgroundBrush}"
+                  Height="70">
+                <Viewbox StretchDirection="DownOnly"
+                         VerticalAlignment="Center"
+                         HorizontalAlignment="Center">
+                    <WrapPanel Orientation="Horizontal" 
+                                VerticalAlignment="Center"
+                                HorizontalAlignment="Center"
+                                MaxWidth="1200">
+                        <ToggleButton x:Name="AllAdvertsButton" 
+                          Style="{StaticResource FilterTabButtonStyle}" 
+                          Content="{DynamicResource All_adverts}"
+                          IsChecked="True"
+                          Click="FilterTabButton_Checked"/>
+
+                        <ToggleButton x:Name="MyAdvertsButton" 
+                          Style="{StaticResource FilterTabButtonStyle}" 
+                          Content="{DynamicResource My_adverts}"
+                          Click="FilterTabButton_Checked"/>
+
+                        <ToggleButton x:Name="ParticipatingButton" 
+                          Style="{StaticResource FilterTabButtonStyle}" 
+                          Content="{DynamicResource Participating}"
+                          Click="FilterTabButton_Checked"/>
+
+                        <Button Click="OpenFiltersWindow" 
+                                Style="{StaticResource FilterButtonStyle}"/>
+                    </WrapPanel>
+                </Viewbox>
+            </Grid>
+
+            <!-- Разделитель -->
+            <Border Grid.Row="1" 
+                    Height="1" 
+                    Style="{StaticResource FilterBlockBorderStyle}"
+                    HorizontalAlignment="Stretch"
+                    VerticalAlignment="Bottom"
+                    Margin="0">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="4" 
+                                    Opacity="0.1" 
+                                    ShadowDepth="1"
+                                    Direction="270"/>
+                </Border.Effect>
+            </Border>
+
+            <!-- Карточки -->
+            <ScrollViewer Grid.Row="2" 
+                          VerticalScrollBarVisibility="Auto"
+                          HorizontalScrollBarVisibility="Disabled">
+                <ItemsControl x:Name="AdvertsList"
+                              Margin="20,0"
+                              ItemsSource="{Binding Adverts}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel Orientation="Horizontal"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Top"
+                                       ItemWidth="300" 
+                                       ItemHeight="Auto"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <models:AdvertCard DataContext="{Binding}"
+                                             Width="280" 
+                                             Height="Auto"
+                                             Margin="10"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+
+            <TextBlock x:Name="NoAdvertsMessage"
+                       Grid.Row="2"
+                       Text="{DynamicResource No_available_adverts}"
+                       FontSize="24"
+                       Foreground="Gray"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       Visibility="Collapsed"/>
+        </Grid>
+
+        <Frame x:Name="DetailsFrame" 
+       Grid.Row="1"
+       NavigationUIVisibility="Hidden"
+       Visibility="Collapsed"/>
+
+        <!-- Footer -->
+        <Grid Grid.Row="2" Background="{DynamicResource MainButtonBrush}">
+            <Viewbox Stretch="Uniform" StretchDirection="DownOnly" MaxWidth="1400">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <!-- Gmail -->
+                    <Button Click="OpenGmail_Click" 
+                    Style="{StaticResource TransparentButtonStyle}"
+                    ToolTip="Написать на почту">
+                        <StackPanel Orientation="Horizontal" Margin="40,0" VerticalAlignment="Center">
+                            <Image Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-gmail-2913990.png"
+                           Width="50" Height="50"/>
+                            <TextBlock Text="volleyhub@gmail.com" 
+                               Margin="10,0"
+                               Foreground="White"
+                               FontSize="18"
+                               VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <!-- Telegram -->
+                    <Button Click="OpenTelegram_Click" 
+                    Style="{StaticResource TransparentButtonStyle}"
+                    ToolTip="Перейти в Telegram">
+                        <StackPanel Orientation="Horizontal" Margin="40,0" VerticalAlignment="Center">
+                            <Image Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-telegram-5968804.png"
+                           Width="50" Height="50"/>
+                            <TextBlock Text="@volleyhub" 
+                               Margin="10,0"
+                               Foreground="White"
+                               FontSize="18"
+                               VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <!-- Viber -->
+                    <Button Click="OpenViber_Click" 
+                    Style="{StaticResource TransparentButtonStyle}"
+                    ToolTip="Позвонить через Viber">
+                        <StackPanel Orientation="Horizontal" Margin="40,0" VerticalAlignment="Center">
+                            <Image Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-viber-3670059.png"
+                           Width="50" Height="50"/>
+                            <TextBlock Text="+375 29 657-13-21" 
+                               Margin="10,0"
+                               Foreground="White"
+                               FontSize="18"
+                               VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <!-- Instagram -->
+                    <Button Click="OpenInstagram_Click" 
+                    Style="{StaticResource TransparentButtonStyle}"
+                    ToolTip="Перейти в Instagram">
+                        <StackPanel Orientation="Horizontal" Margin="40,0" VerticalAlignment="Center">
+                            <Image Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\free-icon-instagram-3955024.png"
+                           Width="50" Height="50"/>
+                            <TextBlock Text="@volleyhub" 
+                               Margin="10,0"
+                               Foreground="White"
+                               FontSize="18"
+                               VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+            </Viewbox>
+        </Grid>
+    </Grid>
+</Window>

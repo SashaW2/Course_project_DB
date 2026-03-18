@@ -1,0 +1,47 @@
+--- Переводим базу данных в архивный мод для создания backup ---
+
+sqlplus / as sysdba;
+
+SHUTDOWN IMMEDIATE;
+STARTUP MOUNT;
+ALTER DATABASE ARCHIVELOG;
+ALTER DATABASE OPEN;
+
+ARCHIVE LOG LIST;
+
+--- Создаем файл для backup базы данных и выдаем права на изменения в этом файле -----
+
+mkdir -p /opt/oracle/backup
+chmod 775 /opt/oracle/backup
+
+--- Заходим в RMAN (Recovery Manager) ---
+
+rman target /
+
+--- Копируем все файлы с данными, а также контрольный файл управления для backup базы данных ---
+
+BACKUP PLUGGABLE DATABASE VolleyHub_pdb FORMAT '/opt/oracle/backup/volleyhub_pdb_%d_%U.bkp';
+BACKUP CURRENT CONTROLFILE FORMAT '/opt/oracle/backup/control_volleyhub_%d_%U.bkp';
+
+--- Уничтожаем файл табличного пространства базы со всеми данными (имитируем поломку базы данных) ---
+
+rm /opt/oracle/homes/OraDBHome21cXE/dbs/volleyhub_data.dbf
+
+--- Сначал закрываем базу для восстановления ---
+
+sqlplus / as sysdba;
+
+ALTER PLUGGABLE DATABASE VolleyHub_pdb CLOSE IMMEDIATE;
+
+--- Делаем backup базы данных, чтобы восстановить ее прошлое состояние ---
+
+rman target /
+
+RESTORE PLUGGABLE DATABASE VolleyHub_pdb;
+RECOVER PLUGGABLE DATABASE VolleyHub_pdb;
+
+--- Открываем базу данных для дальнейшей работы ---
+
+sqlplus / as sysdba
+
+ALTER PLUGGABLE DATABASE VolleyHub_pdb OPEN;

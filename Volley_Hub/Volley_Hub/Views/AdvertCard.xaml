@@ -1,0 +1,251 @@
+﻿<UserControl x:Class="Volley_Hub.Views.AdvertCard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Volley_Hub.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="250" d:DesignWidth="300"
+             MaxWidth="280">
+
+    <UserControl.Resources>
+
+        <!-- Стиль для кнопки -->
+        <Style x:Key="MainButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{DynamicResource MainButtonBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="16,8"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="VerticalAlignment" Value="Bottom"/>
+            <Setter Property="SnapsToDevicePixels" Value="True"/>
+            <Setter Property="UseLayoutRounding" Value="True"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid>
+                            <Border x:Name="border" 
+                                    CornerRadius="8"
+                                    Background="{TemplateBinding Background}"
+                                    BorderThickness="0"
+                                    Padding="{TemplateBinding Padding}"
+                                    SnapsToDevicePixels="True"
+                                    UseLayoutRounding="True">
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="8" Opacity="0.15" ShadowDepth="2"/>
+                                </Border.Effect>
+
+                                <ContentPresenter x:Name="content"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"
+                                                  TextElement.Foreground="{TemplateBinding Foreground}"
+                                                  SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}"/>
+                            </Border>
+                        </Grid>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource MainButtonHoverBrush}"/>
+                                <Setter TargetName="border" Property="Opacity" Value="0.9"/>
+                            </Trigger>
+
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="{DynamicResource MainButtonPressedBrush}"/>
+                                <Setter TargetName="border" Property="RenderTransform">
+                                    <Setter.Value>
+                                        <TranslateTransform Y="1"/>
+                                    </Setter.Value>
+                                </Setter>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Стиль для опасных кнопок -->
+        <Style x:Key="DangerButtonStyle" TargetType="Button" BasedOn="{StaticResource MainButtonStyle}">
+            <Setter Property="Background" Value="{DynamicResource DangerButtonBrush}"/>
+        </Style>
+
+        <!-- Общий стиль для информационных блоков -->
+        <Style x:Key="InfoBlockStyle" TargetType="StackPanel">
+            <Setter Property="Orientation" Value="Horizontal"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Border x:Name="CardBorder" 
+            CornerRadius="10" 
+            Background="{DynamicResource MainBackgroundBrush}"
+            Margin="10" 
+            Padding="15"
+            BorderBrush="{DynamicResource BorderBrush}" 
+            BorderThickness="1">
+
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="10" Opacity="0.2" ShadowDepth="3"/>
+        </Border.Effect>
+
+        <Border.RenderTransform>
+            <TranslateTransform x:Name="CardTransform"/>
+        </Border.RenderTransform>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Адрес -->
+            <Grid Grid.Row="0" Margin="0,0,0,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Source="{DynamicResource Location}" 
+           Width="20" 
+           Height="20" 
+           Margin="0,0,8,0"
+           VerticalAlignment="Center"/>
+
+                <TextBlock Grid.Column="1"
+               Text="{Binding Address, UpdateSourceTrigger=PropertyChanged}"
+               Foreground="{DynamicResource TextPrimaryBrush}"
+               FontWeight="SemiBold"
+               FontSize="16"
+               TextWrapping="Wrap"
+               VerticalAlignment="Center"
+               MaxWidth="220"/>
+            </Grid>
+
+            <!-- Дата -->
+            <StackPanel Grid.Row="1" Style="{StaticResource InfoBlockStyle}">
+                <TextBlock Text="{DynamicResource Date_card}" 
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14" 
+                           FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding Date, StringFormat='dd.MM.yyyy', UpdateSourceTrigger=PropertyChanged}" 
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14"/>
+            </StackPanel>
+
+            <!-- Время (ИСПРАВЛЕНО: 'HH:mm' вместо 'hh:mm') -->
+            <StackPanel Grid.Row="2" Style="{StaticResource InfoBlockStyle}">
+                <TextBlock Text="{DynamicResource Time_card}" 
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14" 
+                           FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding StartTime, StringFormat='HH\\:mm', UpdateSourceTrigger=PropertyChanged}"
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14"/>
+                <TextBlock Text=" - " 
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           Margin="4,0"/>
+                <TextBlock Text="{Binding EndTime, StringFormat='HH\\:mm', UpdateSourceTrigger=PropertyChanged}" 
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14"/>
+            </StackPanel>
+
+            <!-- Уровень игры -->
+            <StackPanel Grid.Row="3" Style="{StaticResource InfoBlockStyle}">
+                <TextBlock Text="{DynamicResource Game_level_card}"
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14" 
+                           FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding GameLevel, UpdateSourceTrigger=PropertyChanged}"
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14"/>
+            </StackPanel>
+
+            <!-- Участники -->
+            <StackPanel Grid.Row="4" Style="{StaticResource InfoBlockStyle}" Margin="0,0,0,15">
+                <TextBlock Text="{DynamicResource Participants_card}"
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontSize="14" 
+                           FontWeight="SemiBold"/>
+                <TextBlock FontSize="14">
+                    <Run Text="{Binding ParticipantsCount, UpdateSourceTrigger=PropertyChanged}"
+                         Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <Run Text="/"
+                         Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    <Run Text="{Binding PeopleCount, UpdateSourceTrigger=PropertyChanged}"
+                         Foreground="{DynamicResource TextPrimaryBrush}"/>
+                </TextBlock>
+            </StackPanel>
+
+            <!-- Пустое пространство -->
+            <Grid Grid.Row="5"/>
+
+            <WrapPanel Grid.Row="6">
+                <!-- Кнопки -->
+                <Button x:Name="SignUpButton"
+                    Grid.Row="6" 
+                    Content="{DynamicResource Subscribe}"
+                    Style="{StaticResource MainButtonStyle}"
+                    Margin="0,10,0,0"
+                    Click="SignUpButton_Click"
+                    Visibility="Collapsed"/>
+
+                <Button x:Name="UnsubscribeButton"
+                    Grid.Row="6" 
+                    Content="{DynamicResource Unsubscribe}"
+                    Style="{StaticResource MainButtonStyle}"
+                    Margin="0,10,0,0"
+                    Click="UnsubscribeButton_Click"
+                    Visibility="Collapsed"/>
+            </WrapPanel>
+
+            <StackPanel x:Name="CreatorButtons"
+                        Grid.Row="7"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Left"
+                        VerticalAlignment="Bottom"
+                        Margin="0,10,0,0"
+                        Visibility="Collapsed">
+                <Button Content="{DynamicResource Edit}" 
+                        Style="{StaticResource MainButtonStyle}" 
+                        Margin="0,0,5,0" 
+                        Click="EditButton_Click"/>
+                <Button Content="{DynamicResource Delete}" 
+                        Style="{StaticResource MainButtonStyle}" 
+                        Click="DeleteButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+
+    <UserControl.Triggers>
+        <EventTrigger RoutedEvent="MouseEnter">
+            <BeginStoryboard>
+                <Storyboard>
+                    <DoubleAnimation Storyboard.TargetName="CardTransform"
+                                     Storyboard.TargetProperty="Y"
+                                     To="-5" 
+                                     Duration="0:0:0.2"/>
+                </Storyboard>
+            </BeginStoryboard>
+        </EventTrigger>
+        <EventTrigger RoutedEvent="MouseLeave">
+            <BeginStoryboard>
+                <Storyboard>
+                    <DoubleAnimation Storyboard.TargetName="CardTransform"
+                                     Storyboard.TargetProperty="Y"
+                                     To="0" 
+                                     Duration="0:0:0.2"/>
+                </Storyboard>
+            </BeginStoryboard>
+        </EventTrigger>
+    </UserControl.Triggers>
+</UserControl>

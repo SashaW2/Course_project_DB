@@ -1,0 +1,145 @@
+﻿<Window x:Class="Volley_Hub.Views.AdminStatisticsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Volley_Hub.Views"
+        mc:Ignorable="d"
+        Title="Статистика" 
+        Width="400"
+        MaxHeight="450"
+        WindowStyle="None" 
+        AllowsTransparency="True"
+        Background="Transparent"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        SizeToContent="Height">
+
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+
+        <Style x:Key="StatItemStyle" TargetType="Border">
+            <Setter Property="Background" Value="#FAFAFA"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Padding" Value="15"/>
+            <Setter Property="Margin" Value="0,5"/>
+        </Style>
+
+        <Style x:Key="StatHeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Foreground" Value="#666666"/>
+            <Setter Property="Margin" Value="0,0,0,5"/>
+        </Style>
+
+        <Style x:Key="StatValueStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Border CornerRadius="25" 
+                Background="White"
+                BorderBrush="#DDDDDD" 
+                BorderThickness="1.5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Заголовок -->
+                <Border Grid.Row="0" Margin="20,15,20,0" Padding="0,0,0,15">
+                    <Grid>
+                        <TextBlock Text="Статистика"
+                            FontSize="22"
+                            FontWeight="Bold"
+                            Foreground="Black"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"/>
+
+                        <Image Source="D:\Университет\3 курс\1 семестр\Базы данных\Курсовой проект\Images\close.png"
+                            Width="16" Height="16"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Center"
+                            Margin="0,0,25,0"
+                            MouseDown="CloseWindow"/>
+                    </Grid>
+                </Border>
+
+                <!-- Верхняя граница с тенью -->
+                <Border Grid.Row="0" BorderBrush="{DynamicResource AboutAppWindow_BorderBrush}" BorderThickness="0,0,0,1"
+                        HorizontalAlignment="Stretch">
+                    <Border.Effect>
+                        <DropShadowEffect Color="{DynamicResource AboutAppWindow_Shadow}" BlurRadius="20" Direction="270" ShadowDepth="1"/>
+                    </Border.Effect>
+                </Border>
+
+                <!-- Основной контент -->
+                <ScrollViewer Grid.Row="1" Margin="15">
+                    <StackPanel>
+                        <!-- Самая популярная площадка -->
+                        <Border Style="{StaticResource StatItemStyle}">
+                            <StackPanel>
+                                <TextBlock Text="Самая популярная площадка" 
+                                         Style="{StaticResource StatHeaderStyle}"/>
+                                <TextBlock Text="{Binding MostPopularAddress}" 
+                                         Style="{StaticResource StatValueStyle}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Популярный уровень игры -->
+                        <Border Style="{StaticResource StatItemStyle}">
+                            <StackPanel>
+                                <TextBlock Text="Популярный уровень" 
+                                         Style="{StaticResource StatHeaderStyle}"/>
+                                <TextBlock Text="{Binding MostPopularLevel}" 
+                                         Style="{StaticResource StatValueStyle}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Средняя стоимость -->
+                        <Border Style="{StaticResource StatItemStyle}">
+                            <StackPanel>
+                                <TextBlock Text="Средняя стоимость" 
+                                         Style="{StaticResource StatHeaderStyle}"/>
+                                <TextBlock Text="{Binding AverageCost}" 
+                                         Style="{StaticResource StatValueStyle}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Объявления за месяц -->
+                        <Border Style="{StaticResource StatItemStyle}">
+                            <StackPanel>
+                                <TextBlock Text="Объявлений за месяц" 
+                                         Style="{StaticResource StatHeaderStyle}"/>
+                                <TextBlock Text="{Binding AdsLastMonth}" 
+                                         Style="{StaticResource StatValueStyle}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Зарегистрированные пользователи -->
+                        <Border Style="{StaticResource StatItemStyle}">
+                            <StackPanel>
+                                <TextBlock Text="Всего пользователей" 
+                                         Style="{StaticResource StatHeaderStyle}"/>
+                                <TextBlock Text="{Binding TotalUsers}" 
+                                         Style="{StaticResource StatValueStyle}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Заблокированные пользователи -->
+                        <Border Style="{StaticResource StatItemStyle}">
+                            <StackPanel>
+                                <TextBlock Text="Заблокировано пользователей" 
+                                         Style="{StaticResource StatHeaderStyle}"/>
+                                <TextBlock Text="{Binding BlockedUsers}" 
+                                         Style="{StaticResource StatValueStyle}"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
